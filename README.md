@@ -113,7 +113,7 @@ A análise busca demonstrar como a Ciência de Dados pode contribuir para a cons
 **Mais do que analisar números, o objetivo é transformar dados em decisões que ajudem a preservar vidas marinhas.**
 
 <p align="center">
-  🐠 🪸 🌊 <strong>Data for Ocean Life.</strong> 🌊 🪸 🐠
+  🐠 🪸 🌊 <strong>Data for AGUA SYS.</strong> 🌊 🪸 🐠
 </p>
 
 ---
